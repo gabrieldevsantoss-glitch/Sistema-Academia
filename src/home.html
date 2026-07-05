@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/home/home.css">
+    <link rel="stylesheet" href="./style/global.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="LogoEtitulo">
+            <img src="../assets/barbell.png" height="60" width="60">
+            <span>
+                <h1>A academia</h1> <span>
+        </div>
+
+    </header>
+
+
+    <main>
+        <section class="menuLateral">
+
+            <div class="paginas" id="home">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    <polyline points="9 22 9 12 15 12 15 22" />
+                </svg> <a>Inicio</a>
+            </div>
+
+            <div class="paginas" id="PagExercicios">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 4v16M18 4v16M3 8h3M18 8h3M3 16h3M18 16h3M6 12h12" />
+                </svg> <a href="exercicios.html" class="linkMenu">Exercicios</a>
+            </div>
+
+            <div class="paginas">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="7" width="20" height="14" rx="2" />
+                    <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                </svg> <a href="equipamentos.html" class="linkMenu">Equipamentos</a>
+            </div>
+
+            <div class="paginas" id="PagTreinos">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="8" y1="6" x2="21" y2="6" />
+                    <line x1="8" y1="12" x2="21" y2="12" />
+                    <line x1="8" y1="18" x2="21" y2="18" />
+                    <line x1="3" y1="6" x2="3.01" y2="6" />
+                    <line x1="3" y1="12" x2="3.01" y2="12" />
+                    <line x1="3" y1="18" x2="3.01" y2="18" />
+                </svg> <a href="treinos.html" class="linkMenu">Treinos</a>
+            </div>
+
+        </section>
+
+
+        <section class="principal">
+
+            <div class="banner">
+                <img src="../assets/banner.png" alt="">
+                <div class="conteudoBanner">
+                    <h1>ENCONTRE O EXERCICIO IDEAL PARA SEU</h1>
+                    <h1 id="h1Treino">TREINO</h1>
+                </div>
+                <button> Explorar exercicios </button>
+            </div>
+
+            <div class="meusTreinos">
+                <h1>Meus treinos</h1>
+                <div id="areaMeusTreinos">
+                </div>
+            </div>
+
+            <div class="carrocel">
+                <h2>EXERCICIOS EM DESTAQUE</h2>
+                <a href="exercicios.html">Ver Todos => </a>
+                <div class="exerciciosDestaque">
+                    <div id="listaExercicio"> </div>
+                </div>              
+            </div>
+
+
+
+
+
+        </section>
+
+        <div id="modal">
+            
+        </div>
+
+    </main>
+
+
+
+    <script src="./js/main.js" type="module"></script>
+</body>
+
+</html>

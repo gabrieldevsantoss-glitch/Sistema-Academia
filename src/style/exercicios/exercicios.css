@@ -1,0 +1,185 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color:  #0d0d0d;
+
+}
+
+#PagExercicios{
+ background-color: rgba(255, 157, 0, 0.3);
+    color: #f4a01c;
+}
+
+#aExercicio{
+color: #f4a01c;
+}
+
+
+main{
+    display: flex;
+    width: 100%;
+}
+
+/* cabecalho */
+.cabecalho {
+    color: #f4a01c;
+    display: flex;
+    align-items: center;
+    background-color:  #161616;
+}
+
+.LogoEtitulo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    background-color: rgba(249, 249, 253, 0);
+
+}
+
+
+
+button:hover {
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+
+/* menu */
+
+
+
+
+.principal {
+    flex: 1;
+    min-height: 100vh;
+}
+
+
+/* TITULO */
+
+.tituloPagina{    
+text-align: start;
+position: relative;
+top: 50px;
+left: 50px ;
+color:white;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+width: max-content;
+}
+
+.tituloPagina p{    
+ color: #787878;
+}
+
+/* EXERCUICIOS */
+
+#exercicios{
+     display: flex;
+    flex-direction: column;  
+    margin: 3%;
+    margin-top: 80px;
+    padding: 2%;
+    background-color: #242424;
+    border-radius: 15px;
+    gap: 20px;
+}
+#exercicios a{
+position: relative;
+color:#f4a01c;
+
+}
+
+#exercicios p{
+color:#888;
+}
+
+.categoria{  
+background-color: rgba(0, 0, 0, 0.322);
+    border-radius: 20px;
+    padding: 20px;
+    padding-left:2%;
+    height: auto; 
+    max-width: 100%;
+    display: flex;
+}
+
+.categoria img{
+min-width: 180px;
+position: relative;
+border-radius: 10px;
+}
+
+.cadaCategoria{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card{
+    border-radius: 15px;
+    height: 290px;
+    width: 220px;
+    background-color: white;
+}
+
+h1{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color: white;
+}
+
+a{
+    position: relative;
+text-align: end;
+    right: 5%;
+}
+
+/* TODOS EXERCICIOS */
+
+
+
+.TodosDaCategoria{
+    display: grid;
+    grid-template-columns: 15% 15% 15% 15% 15%;
+    gap: 25px;
+}    
+
+.cardTodos{
+    border-radius: 15px;
+    height: 280px;
+    width: 100%;        
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;  
+    text-align: center;
+    padding: 5px;
+    overflow: hidden;   
+}
+ 
+.cardTodos img{
+   position: relative;
+    top: 5px;
+    width: 90%;
+    border-radius: 15px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+#VoltarExercicios{    
+padding: 5px 20px;
+position: relative;
+top: -1rem;
+left: 75rem;
+background-color: #f4a01c;
+border-radius: 5px;
+border: 0;
+}

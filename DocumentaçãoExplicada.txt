@@ -1,0 +1,3 @@
+O projeto consiste no consumo da API EXERCISEDB que nos da acesso a mais de 1300 exercícios permitindo categorizar exercicios por parte do corpo ou equipamento .
+Cada exercício inclui instruções detalhadas, animações GIF, foco muscular, nível de dificuldade e categoria de treinamento.
+O sistema ira permitir personalizar treinos, encontrar exercicios possiveis em cada equipamento, e encontrar exercicios de acordo com a parte do corpo alvo

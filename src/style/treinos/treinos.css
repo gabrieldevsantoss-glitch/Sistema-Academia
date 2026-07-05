@@ -1,0 +1,512 @@
+body {
+    background-color: #0d0d0d;
+}
+
+#PagTreinos {
+    background-color: rgba(255, 157, 0, 0.3);
+    color: #f4a01c;
+}
+
+#PagTreinos a {
+    color: #f4a01c;
+}
+
+.pagina-treinos {
+    flex: 1;
+    min-height: 100vh;
+    padding: 48px 70px 70px;
+    color: #f5f5f5;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 350px;
+    padding-bottom: 2rem;
+}
+
+.banner img {
+    width: 95%;
+    height: 85%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.pagina-treinos h2 {
+    font-size: 24px;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+.bloco-treinos,
+.bloco-calendario {
+    background-color: #131212;
+    border: 1px solid #242424;
+    border-radius: 15px;
+    padding: 24px;
+    margin-bottom: 28px;
+}
+
+.topo-bloco-treinos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.topo-bloco-treinos h2 {
+    margin-bottom: 0;
+}
+
+#btnCriarTreino {
+    padding: 11px 18px;
+    border-radius: 8px;
+    border: 1px solid #f4a01c;
+    background-color: #f4a01c;
+    color: #111;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#btnCriarTreino:hover {
+    filter: brightness(1.08);
+}
+
+.cards-treinos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.sem-treinos {
+    grid-column: 1 / -1;
+    color: #aaa;
+    padding: 18px;
+    border: 1px dashed #444;
+    border-radius: 10px;
+    background-color: #1b1b1b;
+}
+
+.treino-card {
+    background-color: #161616;
+    border: 1px solid #2b2b2b;
+    border-radius: 14px;
+    padding: 22px;
+    display: grid;
+    grid-template-columns: 74px 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.icone-treino {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #242424;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icone-treino img {
+    width: 42px;
+    height: 42px;
+}
+
+.conteudo-treino {
+    min-width: 0;
+}
+
+.treino-card h3,
+.calendario-grid h3 {
+    text-transform: uppercase;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.treino-card p,
+.calendario-grid p {
+    color: #b5b5b5;
+    margin-top: 6px;
+}
+
+.select-dia {
+    width: 100%;
+    margin-top: 12px;
+    padding: 11px 12px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background-color: #1f1f1f;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    outline: none;
+    cursor: pointer;
+}
+
+.select-dia:focus {
+    border-color: #f4a01c;
+    box-shadow: 0 0 0 2px rgba(244, 160, 28, 0.18);
+}
+
+.btn-add-exercicio {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #f4a01c;
+    background-color: transparent;
+    color: #f4a01c;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-add-exercicio:hover {
+    background-color: #f4a01c;
+    color: #111;
+}
+
+.lista-exercicios {
+    margin-top: 12px;
+    padding-left: 0;
+    list-style: none;
+}
+
+.lista-exercicios li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+    padding: 9px 10px;
+    border-radius: 7px;
+    background-color: #242424;
+    border: 1px solid #333;
+    color: #f1f1f1;
+    font-size: 14px;
+}
+
+.btn-remover-exercicio {
+    border: none;
+    border-radius: 6px;
+    padding: 5px 8px;
+    background-color: #c0392b;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.acoes-treino {
+    grid-column: 1 / 3;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    cursor: pointer;
+    font-weight: 800;
+}
+
+.btn-editar,
+.btn-excluir {
+    border-radius: 7px;
+    padding: 10px 18px;
+    background-color: transparent;
+}
+
+.btn-editar {
+    border: 1px solid #f4a01c;
+    color: #f4a01c;
+}
+
+.btn-editar:hover {
+    background-color: #f4a01c;
+    color: #111;
+}
+
+.btn-excluir {
+    border: 1px solid #c0392b;
+    color: #ff6b6b;
+}
+
+.btn-excluir:hover {
+    background-color: #c0392b;
+    color: #fff;
+}
+
+.calendario-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.calendario-grid article {
+    background-color: #161616;
+    border: 1px solid #2b2b2b;
+    border-radius: 12px;
+    min-height: 118px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 16px;
+}
+
+.modal-criar-treino,
+.modal-exercicios {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.75);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-criar-treino.ativo,
+.modal-exercicios.ativo {
+    display: flex;
+}
+
+.modal-criar-conteudo,
+.modal-conteudo {
+    width: min(700px, 90%);
+    max-height: 80vh;
+    overflow-y: auto;
+    background-color: #181818;
+    border: 1px solid #333;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.modal-criar-conteudo {
+    width: min(480px, 90%);
+}
+
+.modal-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.modal-topo h2 {
+    color: #fff;
+    margin-bottom: 0;
+}
+
+#fecharModalCriarTreino,
+#fecharModalExercicios {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+    background-color: #2a2a2a;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+#fecharModalCriarTreino:hover,
+#fecharModalExercicios:hover {
+    background-color: #f4a01c;
+    color: #111;
+}
+
+.modal-criar-conteudo label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    color: #ddd;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#nomeTreino,
+#descricaoTreino,
+#pesquisaExercicio {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background-color: #222;
+    color: #fff;
+    outline: none;
+    font-size: 14px;
+}
+
+#descricaoTreino {
+    min-height: 90px;
+    resize: vertical;
+}
+
+#pesquisaExercicio {
+    margin-bottom: 16px;
+}
+
+#nomeTreino:focus,
+#descricaoTreino:focus,
+#pesquisaExercicio:focus {
+    border-color: #f4a01c;
+    box-shadow: 0 0 0 2px rgba(244, 160, 28, 0.18);
+}
+
+#salvarNovoTreino {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #f4a01c;
+    background-color: #f4a01c;
+    color: #111;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#salvarNovoTreino:hover {
+    filter: brightness(1.08);
+}
+
+.lista-modal-exercicios {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item-exercicio-modal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 14px;
+    border-radius: 10px;
+    background-color: #222;
+    border: 1px solid #333;
+}
+
+.item-exercicio-modal h3 {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.item-exercicio-modal p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.item-exercicio-modal button {
+    padding: 9px 14px;
+    border-radius: 7px;
+    border: 1px solid #f4a01c;
+    background-color: transparent;
+    color: #f4a01c;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.item-exercicio-modal button:hover {
+    background-color: #f4a01c;
+    color: #111;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 1100px) {
+    .pagina-treinos {
+        padding: 36px 28px;
+    }
+
+    .cards-treinos {
+        grid-template-columns: 1fr;
+    }
+
+    .calendario-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    main {
+        flex-direction: column;
+    }
+
+    .menuLateral {
+        width: 100%;
+        min-height: auto;
+        padding-bottom: 32px;
+    }
+
+    .pagina-treinos {
+        padding: 28px 18px;
+    }
+
+    .banner {
+        height: 220px;
+    }
+
+    .topo-bloco-treinos {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .calendario-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .treino-card {
+        grid-template-columns: 1fr;
+    }
+
+    .acoes-treino {
+        grid-column: 1;
+    }
+}
+
+.filtros-exercicios-modal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 16px;
+    color: #fff;
+}
+
+.filtros-exercicios-modal select {
+    width: 100%;
+    padding: 11px 12px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background-color: #222;
+    color: #fff;
+    outline: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filtros-exercicios-modal select:focus {
+    border-color: #f4a01c;
+    box-shadow: 0 0 0 2px rgba(244, 160, 28, 0.18);
+}
+
+.filtros-exercicios-modal option {
+    background-color: #222;
+    color: #fff;
+}
